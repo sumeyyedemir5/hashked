@@ -1,0 +1,4 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+hashkovnert/checkpoints/pix2vox-a.pth filter=lfs diff=lfs merge=lfs -text
+hashkovnert/models/u2net.pth filter=lfs diff=lfs merge=lfs -text
