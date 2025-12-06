@@ -20,6 +20,7 @@ class Pix2VoxA(nn.Module):
 
     def forward(self, x):
         encoded = self.encoder(x)
-        decoded = self.decoder(encoded)
-        merged = self.merger(decoded)
+        raw_features, coarse_volumes = self.decoder(encoded)  # 2 çıktı al
+        merged = self.merger(raw_features, coarse_volumes)    # 2 argüman ver
         return merged
+

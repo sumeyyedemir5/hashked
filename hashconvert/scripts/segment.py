@@ -20,8 +20,8 @@ from U2NET.model.u2net import U2NET
 UPLOADS_DIR = os.path.join(PROJECT_ROOT, 'uploads')
 PROCESSED_DIR = os.path.join(PROJECT_ROOT, 'processed')
 MODEL_PATH = os.path.join(PROJECT_ROOT, 'models', 'u2net.pth')
-INPUT_IMAGE = os.path.join(UPLOADS_DIR, 'input_2.png')
-OUTPUT_IMAGE = os.path.join(PROCESSED_DIR, 'input_clean2.png')
+INPUT_IMAGE = os.path.join(UPLOADS_DIR, 'input.jpg')
+OUTPUT_IMAGE = os.path.join(PROCESSED_DIR, 'input_clean.png')
 
 def load_model(model_path):
     print("📦 Model yükleniyor...")
